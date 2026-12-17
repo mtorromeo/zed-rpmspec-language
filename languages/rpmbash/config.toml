@@ -1,0 +1,22 @@
+name = "rpmbash"
+grammar = "rpmbash"
+hidden = true
+line_comments = ["%dnl ", "%{dnl} ", "# "]
+word_characters = ["%", "{", "}", "?", "!"]
+completion_query_characters = ["%", "{", "_"]
+autoclose_before = ";:.,=}])> \t\n"
+brackets = [
+    { start = "{", end = "}", close = true, newline = true },
+    { start = "(", end = ")", close = true, newline = true },
+    { start = "[", end = "]", close = true, newline = false },
+    { start = "\"", end = "\"", close = true, newline = false },
+    { start = "'", end = "'", close = true, newline = false },
+]
+
+# else/elif always outdent: the if doesn't parse until fi is typed
+increase_indent_pattern = '^[^#]*\b(then|do)\s*$|^\s*else\s*$'
+decrease_indent_pattern = '^\s*(elif|else)\b'
+decrease_indent_patterns = [
+    { pattern = '^\s*fi\b', valid_after = ["if", "elif", "else"] },
+    { pattern = '^\s*done\b', valid_after = ["for", "while"] },
+]
