@@ -11,7 +11,7 @@ For completion, hover, and go-to, install [RPM Spec Language Server](https://git
 - Fedora: `sudo dnf install rpm-spec-language-server`
 - Arch: [AUR package](https://aur.archlinux.org/packages/rpm-spec-language-server-git)
 
-Make sure `rpm_lsp_server` is installed and can be found in the PATH.
+Make sure `rpm_lsp_server` is installed and is in the users `$PATH`.
 
 ### Scriptlet languages
 
