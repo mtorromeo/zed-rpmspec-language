@@ -15,7 +15,7 @@ Make sure `rpm_lsp_server` is installed and is in the users `$PATH`.
 
 ### Scriptlet languages
 
-Install the Lua and Perl Zed extensions to get highlighting in `-p <lua>` and `-p /usr/bin/perl` scriptlets.
+Bash and Python are highlighted by default. For RPMLua and other scriptlets, install their corresponding Zed extensions.
 
 ## Acknowledgment
 
