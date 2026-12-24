@@ -1,15 +1,22 @@
 id = "rpmspec"
 name = "RPM Spec"
-version = "0.0.1"
-authors = ["Massimiliano Torromeo <massimiliano.torromeo@gmail.com>"]
+version = "0.1.0"
+authors = ["Massimiliano Torromeo <massimiliano.torromeo@gmail.com>", "Its-J <jonah@fyralabs.com>"]
 description = "RPM Spec language support for Zed"
 repository = "https://github.com/mtorromeo/zed-rpmspec-language"
 schema_version = 1
 
+[grammars.rpmspec]
+repository = "https://gitlab.com/cryptomilk/tree-sitter-rpmspec"
+commit = "abe3c42e7d031c4005bd9514b771b72dc1e8f7ae"
+path = "rpmspec"
+
+[grammars.rpmbash]
+repository = "https://gitlab.com/cryptomilk/tree-sitter-rpmspec"
+commit = "abe3c42e7d031c4005bd9514b771b72dc1e8f7ae"
+path = "rpmbash"
+
+# rpm-spec-language-server, install it separately (rpm_lsp_server on PATH)
 [language_servers.rpmspec]
 name = "RPM Spec Language Server"
 language = "RPM Spec"
-
-[grammars.rpmspec]
-repository = "https://gitlab.com/cryptomilk/tree-sitter-rpmspec"
-commit = "a7b1cff462c2069b005a41848f462d79d67c738f"
