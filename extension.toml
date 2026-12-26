@@ -16,7 +16,13 @@ repository = "https://gitlab.com/cryptomilk/tree-sitter-rpmspec"
 commit = "abe3c42e7d031c4005bd9514b771b72dc1e8f7ae"
 path = "rpmbash"
 
+# specls, from the PATH, or downloaded
+[language_servers.specls]
+name = "specls"
+languages = ["RPM Spec"]
+
 # rpm-spec-language-server, install it separately (rpm_lsp_server on PATH)
 [language_servers.rpmspec]
 name = "RPM Spec Language Server"
-language = "RPM Spec"
+languages = ["RPM Spec"]
+opt_in_languages = ["RPM Spec"]
